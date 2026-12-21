@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- Clean academic diagram skeleton. Edit the boxes; keep the rules:
+     black text/borders/arrows, Arial, no bold, sentence case, thin borders, fill background blocks not dividers.
+     Export: scripts/html2pdf.sh diagram.html diagram.pdf -->
+<html><head><meta charset="utf-8">
+<style>
+  @page { size: 900px 300px; margin: 0; }
+  html, body { margin: 0; background: #fff; }
+  body { width: 900px; height: 300px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; color: #000; font-weight: 400; }
+  .row { display: flex; align-items: center; justify-content: center; height: 300px; gap: 0; }
+  .block { background: #eef3fb; padding: 26px 22px; display: flex; align-items: center; gap: 0; }
+  .box { border: 1px solid #000; background: #fff; padding: 18px 22px; text-align: center; line-height: 1.25; min-width: 96px; }
+  .box.dark { background: #1f2a44; color: #fff; }
+  .arrow { width: 44px; height: 14px; flex: none; }
+  .label { font-size: 14px; text-align: center; margin-top: 6px; }
+</style></head>
+<body>
+<div class="row">
+  <div class="box">input<br>returns</div>
+  <svg class="arrow" viewBox="0 0 44 14"><line x1="0" y1="7" x2="38" y2="7" stroke="#000" stroke-width="1"/><polygon points="44,7 36,3.5 36,10.5" fill="#000"/></svg>
+  <div class="block">
+    <div class="box dark">encoder</div>
+    <svg class="arrow" viewBox="0 0 44 14"><line x1="0" y1="7" x2="38" y2="7" stroke="#000" stroke-width="1"/><polygon points="44,7 36,3.5 36,10.5" fill="#000"/></svg>
+    <div class="box dark">policy</div>
+  </div>
+  <svg class="arrow" viewBox="0 0 44 14"><line x1="0" y1="7" x2="38" y2="7" stroke="#000" stroke-width="1"/><polygon points="44,7 36,3.5 36,10.5" fill="#000"/></svg>
+  <div class="box">portfolio<br>weights</div>
+</div>
+</body></html>

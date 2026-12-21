@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Motivated Example (Figure 1), paradigm: running example plus failure case, side by side.
+     Replace text with a REAL failure case from your own system. Export: scripts/html2pdf.sh -->
+<html><head><meta charset="utf-8"><style>
+ @page { size: 900px 330px; margin: 0; }
+ html,body{margin:0;background:#fff}
+ body{width:900px;height:330px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#000;font-weight:400}
+ .wrap{display:flex;gap:24px;padding:18px 20px;box-sizing:border-box;height:330px}
+ .col{flex:1;border:1px solid #000;display:flex;flex-direction:column}
+ .head{padding:8px 12px;border-bottom:1px solid #000;font-size:14px}
+ .head.bad{background:#fbeae6}.head.good{background:#e6f0fb}
+ .q{padding:10px 12px;border-bottom:1px solid #000;font-style:italic}
+ pre{margin:0;padding:10px 12px;font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.45;flex:1}
+ .hl{background:#f6c9bd}
+ .res{padding:8px 12px;border-top:1px solid #000;font-size:14px}
+</style></head><body><div class="wrap">
+ <div class="col"><div class="head bad">(a) Existing method: wrong result</div>
+  <div class="q">"Which professors published at least 3 papers in 2024?"</div>
+<pre>SELECT name FROM professor p
+JOIN paper r ON p.id = r.author_id
+WHERE r.year = 2024
+<span class="hl">-- missing GROUP BY / HAVING</span></pre>
+  <div class="res">Returns every professor with any 2024 paper (1,284 rows).</div></div>
+ <div class="col"><div class="head good">(b) Ours: correct result</div>
+  <div class="q">"Which professors published at least 3 papers in 2024?"</div>
+<pre>SELECT name FROM professor p
+JOIN paper r ON p.id = r.author_id
+WHERE r.year = 2024
+GROUP BY p.id HAVING COUNT(*) &gt;= 3</pre>
+  <div class="res">Returns the 57 matching professors.</div></div>
+</div></body></html>

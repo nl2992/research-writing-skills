@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Solution Overview, paradigm: three-column pipeline (input/search space | method | result).
+     Output and input explicit. Module names must match section headings. -->
+<html><head><meta charset="utf-8"><style>
+ @page { size: 960px 300px; margin: 0; }
+ html,body{margin:0;background:#fff}
+ body{width:960px;height:300px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#000}
+ .row{display:flex;align-items:stretch;height:300px;padding:16px 18px;box-sizing:border-box;gap:0}
+ .panel{background:#eef3fb;padding:12px;display:flex;flex-direction:column;gap:12px;justify-content:center;flex:1}
+ .t{font-size:13px;text-align:center}
+ .box{border:1px solid #000;background:#fff;padding:10px 12px;text-align:center}
+ .dark{background:#1f2a44;color:#fff}
+ .ar{width:42px;flex:none;align-self:center}
+</style></head><body><div class="row">
+ <div class="panel"><div class="t">Input</div><div class="box">asset returns<br>(daily, N assets)</div><div class="box">cost model</div></div>
+ <svg class="ar" viewBox="0 0 42 14"><line x1="0" y1="7" x2="36" y2="7" stroke="#000"/><polygon points="42,7 34,3.5 34,10.5" fill="#000"/></svg>
+ <div class="panel"><div class="t">Method</div><div class="box dark">encoder</div><div class="box dark">CVaR policy</div><div class="box dark">turnover penalty</div></div>
+ <svg class="ar" viewBox="0 0 42 14"><line x1="0" y1="7" x2="36" y2="7" stroke="#000"/><polygon points="42,7 34,3.5 34,10.5" fill="#000"/></svg>
+ <div class="panel"><div class="t">Output</div><div class="box">portfolio weights</div><div class="box">risk report</div></div>
+</div></body></html>

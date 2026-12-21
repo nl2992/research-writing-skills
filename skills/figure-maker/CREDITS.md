@@ -1,0 +1,6 @@
+# Credits
+
+- **Figure & Table Guide**, Zhuang Liu Lab, Princeton University. https://github.com/zlab-princeton-internal/figure-guide . CC BY 4.0. Rules in `references/` are paraphrased, reorganised and extended with scripts and templates (changes made). Example images from the source are not included. Table macros originate from MAE (He et al., 2022) as shown in that guide.
+- **academic-figure-skill**, TingxiYu. https://github.com/TingxiYu/academic-figure-skill . Apache License 2.0. `references/nature-notes.md` and `references/qa-checklist.md` are adapted and condensed from its design principles, palette, export and QA ideas. This is a modified, condensed derivative; none of its scripts or assets are included. Licence: http://www.apache.org/licenses/LICENSE-2.0
+- **figure-designer** (local skill, CC-BY-4.0): `references/roles/` holds its reference files unchanged. The precedence table and merged workflow are new.
+- **Supervisor-Skills** handbook (HKUST DIAL, CC BY-NC-SA 4.0): chapter 4 plotting guidance paraphrased in `references/figure-guide.md` and `figure-todos.md` (changes made). Example code and HTML templates in `examples/` and `templates/` are original and use illustrative data.

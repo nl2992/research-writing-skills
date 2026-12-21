@@ -1,0 +1,24 @@
+% Table macros from MAE (He et al.), as shown in the Princeton figure guide (CC BY 4.0).
+\usepackage{array}
+% Fixed-width centred column, e.g. x{54}
+\newcolumntype{x}[1]{>{\centering\arraybackslash}p{#1pt}}
+% Thicker horizontal line, e.g. under the header
+\newlength\savewidth
+\newcommand\shline{\noalign{\global\savewidth\arrayrulewidth
+  \global\arrayrulewidth 1pt}\hline\noalign{\global\arrayrulewidth\savewidth}}
+% Column padding and row spacing, e.g. \tablestyle{4pt}{1.05}
+\newcommand{\tablestyle}[2]{\setlength{\tabcolsep}{#1}%
+  \renewcommand{\arraystretch}{#2}\centering\footnotesize}
+
+% Example
+% \begin{table}[t]
+% {\tablestyle{4pt}{1.1}
+% \begin{tabular}{lx{54}x{54}x{54}}
+% method & top-1 acc. (\%) & params (M) & FLOPs (G) \\
+% \shline
+% baseline & 76.1 & 25.6 & 4.1 \\
+% ours & \textbf{83.1} & 28.4 & 4.5 \\
+% \shline
+% \end{tabular}}
+% \caption{Comparison with previous methods on ImageNet.}
+% \end{table}

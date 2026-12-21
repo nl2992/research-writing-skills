@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- Three layout options for one idea, shown together so you can pick one. Replace the labels. -->
+<html><head><meta charset="utf-8">
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #000; margin: 24px; width: 760px; }
+  h2 { font-size: 13px; font-weight: 400; margin: 22px 0 6px; }
+  .opt { border: 1px solid #000; padding: 18px; display: flex; align-items: center; gap: 12px; }
+  .box { border: 1px solid #000; padding: 10px 14px; text-align: center; background: #fff; }
+  .bg { background: #eef3fb; padding: 14px; display: flex; gap: 12px; align-items: center; }
+  .col { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  .ar { font-size: 18px; }
+</style></head><body>
+<h2>Option A: left to right chain</h2>
+<div class="opt"><div class="box">data</div><span class="ar">&rarr;</span><div class="box">model</div><span class="ar">&rarr;</span><div class="box">output</div></div>
+<h2>Option B: old method above, ours below</h2>
+<div class="opt col" style="align-items:stretch">
+  <div class="bg"><div class="box">data</div><span class="ar">&rarr;</span><div class="box">fixed rule</div><span class="ar">&rarr;</span><div class="box">weights</div></div>
+  <div class="bg" style="background:#fdf1ec"><div class="box">data</div><span class="ar">&rarr;</span><div class="box">learned policy</div><span class="ar">&rarr;</span><div class="box">weights</div></div>
+</div>
+<h2>Option C: one shaded block around the core idea</h2>
+<div class="opt"><div class="box">data</div><span class="ar">&rarr;</span><div class="bg"><div class="box">encoder</div><span class="ar">&rarr;</span><div class="box">policy</div></div><span class="ar">&rarr;</span><div class="box">output</div></div>
+</body></html>

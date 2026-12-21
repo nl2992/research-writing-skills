@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- Solution Overview, paradigm: two-level (offline above, online below) with a feedback arrow. -->
+<html><head><meta charset="utf-8"><style>
+ @page { size: 900px 360px; margin: 0; }
+ html,body{margin:0;background:#fff}
+ body{width:900px;height:360px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#000}
+ .wrap{padding:16px 18px;box-sizing:border-box;height:360px;display:flex;flex-direction:column;gap:14px}
+ .lvl{background:#eef3fb;padding:10px 14px;display:flex;align-items:center;gap:0;flex:1}
+ .lvl.on{background:#fdf1ec}
+ .lab{width:70px;font-size:13px}
+ .box{border:1px solid #000;background:#fff;padding:10px 14px;text-align:center;min-width:110px}
+ .dark{background:#1f2a44;color:#fff}
+ .ar{width:40px;flex:none}
+ .fb{text-align:center;font-size:13px}
+</style></head><body><div class="wrap">
+ <div class="lvl"><div class="lab">Offline</div>
+  <div class="box">historical data</div><svg class="ar" viewBox="0 0 40 14"><line x1="0" y1="7" x2="34" y2="7" stroke="#000"/><polygon points="40,7 32,3.5 32,10.5" fill="#000"/></svg>
+  <div class="box dark">train policy</div><svg class="ar" viewBox="0 0 40 14"><line x1="0" y1="7" x2="34" y2="7" stroke="#000"/><polygon points="40,7 32,3.5 32,10.5" fill="#000"/></svg>
+  <div class="box">checkpoint</div></div>
+ <div class="fb">checkpoint loaded, live feedback returns to training</div>
+ <div class="lvl on"><div class="lab">Online</div>
+  <div class="box">live prices</div><svg class="ar" viewBox="0 0 40 14"><line x1="0" y1="7" x2="34" y2="7" stroke="#000"/><polygon points="40,7 32,3.5 32,10.5" fill="#000"/></svg>
+  <div class="box dark">policy inference</div><svg class="ar" viewBox="0 0 40 14"><line x1="0" y1="7" x2="34" y2="7" stroke="#000"/><polygon points="40,7 32,3.5 32,10.5" fill="#000"/></svg>
+  <div class="box">rebalance orders</div></div>
+</div></body></html>
