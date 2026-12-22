@@ -22,6 +22,16 @@ After:
 
 Why: negative framing and stacked hedges removed (anti-defensive 3, 4). The scope ("in the settings we test") stays because it is real. The "not superior in all regimes" caveat moves to the Limitations paragraph, stated once.
 
+## 2b. "We do not claim X" and "we only claim Y"
+
+Before:
+> We do not claim that our method is optimal or applies to all markets. We only claim that it performs well in the settings we tested.
+
+After:
+> The allocator lowers maximum drawdown on all three datasets, which cover equities, rates and credit from [period].
+
+Why: both sentences are the same defensive move. The first denies a claim nobody made, the second shrinks the real one. The scope is stated as a fact (which datasets, which period). If untested regimes matter, one plain sentence goes in Limitations: "Results are for daily data; intraday execution is not tested."
+
 ## 3. Introduction paragraph (method detail too early, vague citation)
 
 Before:

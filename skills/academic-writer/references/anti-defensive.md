@@ -17,6 +17,20 @@ A limit stays when it affects validity of the claim, interpretation of the evide
 ## Patterns to remove unless needed for accuracy
 "This paper does not claim...", "We do not attempt to...", "This is not to say...", "The goal is not X but Y", "Although this study has limitations...", "Of course, this does not fully capture...", "It is worth noting that...", "To be clear...", reflexive "rather than" and "instead of".
 
+## The "we do not claim X" and "we only claim Y" pair
+Both are the same move: the author negotiates with an imagined critic instead of stating the result. "We do not claim X" names something nobody asserted. "We only claim Y" shrinks the contribution in advance and invites the reader to look for what is missing. Treat both, and their variants (does not attempt, make no claim, merely show, simply argue, this should not be read as), as defects on one sighting.
+
+Repair in three steps:
+1. Delete the "not X" half. If X was never asserted, nothing is lost.
+2. Rewrite Y as a plain positive statement of what the evidence shows, with its scope as a fact: "We show Y on A, B and C."
+3. If X is a real overreach risk the reader could draw, handle it with evidence or in Limitations once: "The experiments use daily data, so intraday behaviour is untested." Never as a preface to the claim.
+
+Before: `We do not claim our allocator is optimal; we only claim it lowers drawdown in our tests.`
+After: `The allocator lowers maximum drawdown on all three datasets.` (limitation, if real, in Limitations: `Results are for daily data.`)
+
+Before: `We make no claim of causality and only report associations.`
+After: `X is associated with Y in this observational sample.`
+
 ## Examples
 - We do not claim these cases represent all contexts. -> The cases show how the mechanism operates in three institutional settings. (only if three settings are in the draft)
 - This does not mean design alone determines outcomes. -> Outcomes depend on how design interacts with administrative capacity. (only if supported)

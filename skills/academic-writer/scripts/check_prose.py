@@ -13,6 +13,12 @@ STOCK = ["delve", "underscore", "showcase", "leverage", "harness", "foster", "pi
 CONTR = re.compile(r"\b\w+(n't|'re|'ve|'ll|'d|'m)\b|\b(it|that|there|here|what|he|she|let)'s\b", re.I)
 NOTBUT = re.compile(r"\b(not (just|only|merely)?\s*[^.;]{1,60}?,?\s*but\b|is not [^.;]{1,50}\bit is\b|rather than)", re.I)
 QUOTEPUNCT = re.compile(r'[,.]["\u201d]')
+DISCLAIM = re.compile(
+    r"\b(we|this (paper|work|study|article)|our (work|method|approach|results|study))\s+"
+    r"((do(es)?\s+not|don't|doesn't|never|make no|cannot|can't)\s+(claim|attempt|aim|intend|seek|argue|purport|suggest|assert|mean|imply|contend)"
+    r"|(only|merely|simply|just|solely)\s+(claim|argue|show|aim|attempt|seek|assert|contend|suggest))"
+    r"|\b(no claim is made|is not intended to|are not intended to|without claiming|we make no claim|not to claim|this should not be (taken|read|interpreted))",
+    re.I)
 BOLDLABEL = re.compile(r"^\s*[-*]\s+\*\*[^*]+\*\*")
 
 def main():
@@ -43,6 +49,8 @@ def main():
                 rep(i, f"STOCK '{w}'", line)
         if NOTBUT.search(line):
             rep(i, "NOT-X-BUT-Y", line)
+        if DISCLAIM.search(line):
+            rep(i, "DISCLAIMER FRAMING (state the claim and its scope positively)", line)
         if mode == "paper" and QUOTEPUNCT.search(line):
             rep(i, "QUOTE-PUNCT (logical style: punctuation outside quotes unless quoted)", line)
         if BOLDLABEL.match(line):

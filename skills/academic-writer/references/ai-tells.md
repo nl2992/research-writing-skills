@@ -4,6 +4,7 @@ Condensed from the humanizer skill (MIT; based on Wikipedia, "Signs of AI writin
 
 ## Structural (strongest)
 1. **Staged contrast:** "not X but Y", "it is not just X, it is Y", "rather than X". Say Y.
+1b. **Disclaimer framing:** "we do not claim X", "we only claim Y", "we merely show", "this is not to say", "no claim is made". Strong tell, act on one sighting. Rewrite as a positive statement with scope (`anti-defensive.md`).
 2. **One-line closers:** a final sentence that restates the paragraph. Cut it.
 3. **Staged openers:** "In today's fast-moving landscape", "In recent years, X has attracted growing attention". Start with the claim.
 4. **Forced triads:** three parallel items where two or four are true. Keep the real count.

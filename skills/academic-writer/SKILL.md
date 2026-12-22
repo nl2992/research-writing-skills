@@ -71,6 +71,7 @@ No closing summary paragraph. See `examples.md` for 13 worked cases.
 - Never output `—`. Avoid ` -- ` and `---` in prose. Run the script.
 - Never add a number, citation, mechanism, scenario or dataset the source lacks.
 - Never turn "suggests" into "proves" or association into cause without flagging.
+- No disclaimer framing. Do not write "we do not claim X", "we do not attempt X", "we only claim Y", "we merely show Y" or "this is not to say". State what the paper shows and the scope in positive terms ("The experiments cover three datasets from 2015 to 2023."). A real limitation is written once, as a plain fact, in Limitations. "Only" stays when it is a true scope word with a number or object ("only on daily data"), not as a shield.
 - Real and planned results are phrased differently.
 - Check the venue's and advisor's LLM-use policy before submission; some forbid LLM-written content or require disclosure, and the HKUSTDial handbook author forbids it for their students (`profiles.md`).
 
